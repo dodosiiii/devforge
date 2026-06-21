@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Dodosi DevForge">
+  <defs>
+    <linearGradient id="fg" x1="8" y1="8" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="0.5" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="10" fill="#090b0d"/>
+  <path d="M10 14c0-2.8 2.2-5 5-5h13c7.2 0 12 5 12 12s-4.8 12-12 12H20v8H10V14Z" fill="#0a0e14" stroke="#1e293b" stroke-width="1.5"/>
+  <path d="M18 18h9c2.8 0 5 1.6 5 4s-2.2 4-5 4h-9V18Z" fill="url(#fg)" opacity="0.85"/>
+  <path d="M14 14h9l-4 11h8l-11 16 4-12h-9l3-15Z" fill="url(#fg)"/>
+</svg>
